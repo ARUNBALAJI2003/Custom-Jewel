@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F0F0F" />
+  <title>Our Story — Aurelia Jewels</title>
+  <meta name="description" content="A hundred years of careful work — the story of Aurelia Jewels, from 1924 to today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our Story — Aurelia Jewels" />
+  <meta property="og:description" content="A hundred years of careful work — the story of Aurelia Jewels, from 1924 to today." />
+  <meta property="og:image" content="/images/hero-model.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark">A</div>
+      <div class="loader__name">AURELIA</div>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="header" id="header">
+    <a href="/index.html" class="logo" aria-label="Aurelia Jewels home">
+      <span class="logo__mark">A</span>
+      <span class="logo__text">AURELIA<small>JEWELS</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="/index.html#collections" class="nav__link">Collections</a>
+      <a href="/our-story.html" class="nav__link">Our Story</a>
+      <a href="/custom-design.html" class="nav__link">Custom Design</a>
+      <a href="/materials.html" class="nav__link">Materials</a>
+      <a href="/care-guide.html" class="nav__link">Care</a>
+      <a href="/faq.html" class="nav__link">FAQ</a>
+      <a href="/testimonials.html" class="nav__link">Testimonials</a>
+      <a href="/book-appointment.html" class="nav__link nav__link--cta">Book Appointment</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <main>
+    <section class="section" style="padding-top:14rem;text-align:center;max-width:980px;margin:0 auto;">
+      <p class="eyebrow reveal">About Us · Est. 1924</p>
+      <h1 class="section__title reveal" style="font-size:clamp(2.6rem,5vw,4.4rem);">A Hundred Years of <em>Hard Work</em></h1>
+      <p class="reveal" style="max-width:640px;margin:1.5rem auto 0;color:var(--ink-soft,#5a5346);font-size:1.05rem;line-height:1.7;">For a hundred years, we have believed jewelry should mean something. This is the story of four generations who love this craft.</p>
+    </section>
+
+    <div class="section-wrap section-wrap--light">
+    <section class="section about">
+      <div class="about__media reveal" data-tilt>
+        <img src="/images/about.jpg" alt="The Aurelia boutique interior" />
+      </div>
+      <div class="about__content reveal">
+        <p class="eyebrow">About Us</p>
+        <h2 class="section__title">Beautiful Jewelry, Built to <em>Last</em></h2>
+        <p class="about__lead">We started at one small workbench in old Paris with one promise — to make jewelry that lasts a lifetime.</p>
+        <div class="about__pillars">
+          <div><h4>How We Think</h4><p>We make jewelry to last, not to follow short trends.</p></div>
+          <div><h4>Traditional Skills</h4><p>Hand-finishing skills passed down through four generations.</p></div>
+          <div><h4>Fair Sourcing</h4><p>Every stone can be traced and is conflict-free.</p></div>
+          <div><h4>High Quality</h4><p>Every piece is certified and signed by the jeweler who made it.</p></div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <section class="section legacy">
+      <div class="legacy__bg" data-parallax="0.15"></div>
+      <div class="section__head reveal">
+        <p class="eyebrow">The Legacy Wall</p>
+        <h2 class="section__title">Big Moments in Our <em>Story</em></h2>
+      </div>
+      <div class="legacy__timeline">
+        <div class="legacy__item reveal">
+          <span class="legacy__year">1924</span>
+          <div class="legacy__content"><h3>Our First Workshop</h3><p>Aurelia Vance opens her first small workshop, promising to make jewelry that lasts a lifetime.</p></div>
+        </div>
+        <div class="legacy__item reveal">
+          <span class="legacy__year">1958</span>
+          <div class="legacy__content"><h3>Our Master Jewelers</h3><p>Fourteen master jewelers join the team. Their methods are still used today.</p></div>
+        </div>
+        <div class="legacy__item reveal">
+          <span class="legacy__year">1989</span>
+          <div class="legacy__content"><h3>Traditional Skills</h3><p>Aurelia starts using fairly sourced stones, long before others in the industry.</p></div>
+        </div>
+        <div class="legacy__item reveal">
+          <span class="legacy__year">Today</span>
+          <div class="legacy__content"><h3>A Living Story</h3><p>Four generations later, every Aurelia piece is still finished by hand.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="logo__mark">A</span>
+        <span class="logo__text">AURELIA<small>JEWELS</small></span>
+        <p>Handmade jewelry since 1924.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="/index.html#collections">Collections</a>
+        <a href="/our-story.html">Our Story</a>
+        <a href="/custom-design.html">Custom Design</a>
+        <a href="/materials.html">Materials</a>
+        <a href="/care-guide.html">Care Guide</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/testimonials.html">Testimonials</a>
+        <a href="/book-appointment.html">Book Appointment</a>
+      </nav>
+      <div class="footer__news">
+        <h4>Our Newsletter</h4>
+        <p>New pieces and private events, sent to your inbox.</p>
+        <form class="footer__news-form" id="newsForm">
+          <input type="email" placeholder="Your email" aria-label="Email for newsletter" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Aurelia Jewels. All rights reserved.</p>
+      <p>Made with care · Paris</p>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F0F0F" />
+  <title>Collections — Aurelia Jewels</title>
+  <meta name="description" content="See our four main jewelry collections — Diamonds, Gold, Emeralds, and Sapphires." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Collections — Aurelia Jewels" />
+  <meta property="og:description" content="See our four main jewelry collections — Diamonds, Gold, Emeralds, and Sapphires." />
+  <meta property="og:image" content="/images/hero-model.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark">A</div>
+      <div class="loader__name">AURELIA</div>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="header" id="header">
+    <a href="/index.html" class="logo" aria-label="Aurelia Jewels home">
+      <span class="logo__mark">A</span>
+      <span class="logo__text">AURELIA<small>JEWELS</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="/index.html#collections" class="nav__link">Collections</a>
+      <a href="/our-story.html" class="nav__link">Our Story</a>
+      <a href="/custom-design.html" class="nav__link">Custom Design</a>
+      <a href="/materials.html" class="nav__link">Materials</a>
+      <a href="/care-guide.html" class="nav__link">Care</a>
+      <a href="/faq.html" class="nav__link">FAQ</a>
+      <a href="/testimonials.html" class="nav__link">Testimonials</a>
+      <a href="/book-appointment.html" class="nav__link nav__link--cta">Book Appointment</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <main>
+    <section class="section" style="padding-top:14rem;text-align:center;max-width:980px;margin:0 auto;">
+      <p class="eyebrow reveal">Signature Collections</p>
+      <h1 class="section__title reveal" style="font-size:clamp(2.6rem,5vw,4.4rem);">Four Beautiful <em>Collections</em></h1>
+      <p class="reveal" style="max-width:640px;margin:1.5rem auto 0;color:var(--ink-soft,#5a5346);font-size:1.05rem;line-height:1.7;">Each Aurelia collection is its own universe — distinct in stone, in metal, in mood. Discover the four houses of our maison.</p>
+    </section>
+
+    <div class="section-wrap section-wrap--light">
+    <section class="section collections">
+      <div class="collections__grid">
+        <article class="collection-card reveal" data-tilt onclick="location.href='/celestial-diamonds.html'" style="cursor:pointer;">
+          <div class="collection-card__img"><img src="/images/celestial-diamonds.jpg" alt="Celestial Diamonds collection" /></div>
+          <div class="collection-card__body"><h3>Celestial Diamonds</h3><p>Diamonds cut to shine like stars — bright and beautiful on the skin.</p><a href="/celestial-diamonds.html" class="collection-card__link">See more →</a></div>
+        </article>
+        <article class="collection-card reveal" data-tilt>
+          <div class="collection-card__img"><img src="/images/eternal-gold.jpg" alt="Eternal Gold collection" /></div>
+          <div class="collection-card__body"><h3>Eternal Gold</h3><p>Warm 24-karat gold, shaped by hand into pieces that last for generations.</p><span class="collection-card__link">See more →</span></div>
+        </article>
+        <article class="collection-card reveal" data-tilt>
+          <div class="collection-card__img"><img src="/images/royal-emeralds.jpg" alt="Royal Emeralds collection" /></div>
+          <div class="collection-card__body"><h3>Royal Emeralds</h3><p>Deep green emeralds, sourced fairly, that stand out in any room.</p><span class="collection-card__link">See more →</span></div>
+        </article>
+        <article class="collection-card reveal" data-tilt>
+          <div class="collection-card__img"><img src="/images/midnight-sapphire.jpg" alt="Midnight Sapphire collection" /></div>
+          <div class="collection-card__body"><h3>Midnight Sapphire</h3><p>The deep blue of evening, set in white gold with bright diamonds.</p><span class="collection-card__link">See more →</span></div>
+        </article>
+      </div>
+    </section>
+    </div>
+
+    <section class="section masterpieces">
+      <div class="section__head reveal">
+        <p class="eyebrow">Featured Pieces</p>
+        <h2 class="section__title">Our Top <em>Picks</em></h2>
+      </div>
+      <div class="masonry">
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-1.jpg" alt="Diamond cascade necklace" /><figcaption>Aurora Necklace</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-2.jpg" alt="Solitaire engagement ring" /><figcaption>The Promise</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-3.jpg" alt="Chandelier earrings" /><figcaption>Light Drops</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-4.jpg" alt="Emerald bracelet" /><figcaption>Royal Vine</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-5.jpg" alt="Sapphire pendant" /><figcaption>Night Sapphire</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-6.jpg" alt="Stacked gold rings" /><figcaption>Stacking Rings</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="logo__mark">A</span>
+        <span class="logo__text">AURELIA<small>JEWELS</small></span>
+        <p>Handmade jewelry since 1924.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="/index.html#collections">Collections</a>
+        <a href="/our-story.html">Our Story</a>
+        <a href="/custom-design.html">Custom Design</a>
+        <a href="/materials.html">Materials</a>
+        <a href="/care-guide.html">Care Guide</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/testimonials.html">Testimonials</a>
+        <a href="/book-appointment.html">Book Appointment</a>
+      </nav>
+      <div class="footer__news">
+        <h4>Our Newsletter</h4>
+        <p>New pieces and private events, sent to your inbox.</p>
+        <form class="footer__news-form" id="newsForm">
+          <input type="email" placeholder="Your email" aria-label="Email for newsletter" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Aurelia Jewels. All rights reserved.</p>
+      <p>Made with care · Paris</p>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F0F0F" />
+  <title>Aurelia Jewels — Beautiful Handmade Jewelry</title>
+  <meta name="description" content="Aurelia Jewels makes beautiful handmade jewelry. See our diamond, gold, emerald, and sapphire collections — pieces made to last a lifetime." />
+  <meta name="keywords" content="luxury jewelry, fine jewelry, diamonds, gold, emeralds, sapphire, engagement rings, bespoke jewelry, Aurelia Jewels" />
+  <meta name="author" content="Aurelia Jewels" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aurelia Jewels — Beautiful Handmade Jewelry" />
+  <meta property="og:description" content="Beautiful jewelry, made by hand, made to last." />
+  <meta property="og:image" content="/images/hero-model.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Loading Screen ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark">A</div>
+      <div class="loader__name">AURELIA</div>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ===== Custom Cursor ===== -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- ===== Floating Particles ===== -->
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+
+  <!-- ===== Scroll Progress ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <a href="#hero" class="logo" aria-label="Aurelia Jewels home">
+      <span class="logo__mark">A</span>
+      <span class="logo__text">AURELIA<small>JEWELS</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="/index.html#collections" class="nav__link">Collections</a>
+      <a href="/our-story.html" class="nav__link">Our Story</a>
+      <a href="/custom-design.html" class="nav__link">Custom Design</a>
+      <a href="/materials.html" class="nav__link">Materials</a>
+      <a href="/care-guide.html" class="nav__link">Care</a>
+      <a href="/faq.html" class="nav__link">FAQ</a>
+      <a href="/testimonials.html" class="nav__link">Testimonials</a>
+      <a href="/book-appointment.html" class="nav__link nav__link--cta">Book Appointment</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <!-- Dark overlay for text legibility -->
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow reveal">Fine Jewelry Maker · Since 1924</p>
+        <h1 class="hero__title reveal">Beautiful Jewelry,<br /><em>Made to Last a Lifetime</em></h1>
+        <p class="hero__sub reveal">Beautiful jewelry, made by hand, made to last.</p>
+        <div class="hero__actions reveal">
+          <a href="#collections" class="btn btn--gold" data-cursor="explore">See Our Jewelry</a>
+          <a href="#contact" class="btn btn--ghost" data-cursor="book">Book a Meeting</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- ===== Signature Collections ===== -->
+    <div class="section-wrap section-wrap--light">
+    <section class="section collections" id="collections">
+      <div class="section__head reveal">
+        <p class="eyebrow">01 — Our Collections</p>
+        <h2 class="section__title">Four Beautiful <em>Collections</em></h2>
+      </div>
+      <div class="collections__grid">
+        <article class="collection-card reveal" data-tilt onclick="location.href='/celestial-diamonds.html'" style="cursor:pointer;">
+          <div class="collection-card__img"><img src="/images/celestial-diamonds.jpg" alt="Celestial Diamonds collection" /></div>
+          <div class="collection-card__body">
+            <h3>Celestial Diamonds</h3>
+            <p>Diamonds cut to shine like stars — bright and beautiful on the skin.</p>
+            <a href="/celestial-diamonds.html" class="collection-card__link">See more →</a>
+          </div>
+        </article>
+        <article class="collection-card reveal" data-tilt onclick="location.href='/eternal-gold.html'" style="cursor:pointer;">
+          <div class="collection-card__img"><img src="/images/eternal-gold.jpg" alt="Eternal Gold collection" /></div>
+          <div class="collection-card__body">
+            <h3>Eternal Gold</h3>
+            <p>Warm 24-karat gold, shaped by hand into pieces that last for generations.</p>
+            <a href="/eternal-gold.html" class="collection-card__link">See more →</a>
+          </div>
+        </article>
+        <article class="collection-card reveal" data-tilt onclick="location.href='/royal-emeralds.html'" style="cursor:pointer;">
+          <div class="collection-card__img"><img src="/images/royal-emeralds.jpg" alt="Royal Emeralds collection" /></div>
+          <div class="collection-card__body">
+            <h3>Royal Emeralds</h3>
+            <p>Deep green emeralds, sourced fairly, that stand out in any room.</p>
+            <a href="/royal-emeralds.html" class="collection-card__link">See more →</a>
+          </div>
+        </article>
+        <article class="collection-card reveal" data-tilt onclick="location.href='/midnight-sapphire.html'" style="cursor:pointer;">
+          <div class="collection-card__img"><img src="/images/midnight-sapphire.jpg" alt="Midnight Sapphire collection" /></div>
+          <div class="collection-card__body">
+            <h3>Midnight Sapphire</h3>
+            <p>The deep blue of evening, set in white gold with bright diamonds.</p>
+            <a href="/midnight-sapphire.html" class="collection-card__link">See more →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    </div>
+
+    <!-- ===== Craftsmanship Journey ===== -->
+    <div class="section-wrap section-wrap--light">
+    <section class="section craft" id="craft">
+      <div class="section__head reveal">
+        <p class="eyebrow">02 — How We Make It</p>
+        <h2 class="section__title">From First Drawing to <em>Finished Jewel</em></h2>
+      </div>
+      <ol class="timeline" id="timeline">
+        <li class="timeline__step reveal">
+          <span class="timeline__num">01</span>
+          <h3>Design Sketch</h3>
+          <p>Every piece starts as a drawing — we turn the idea into a clear design.</p>
+        </li>
+        <li class="timeline__step reveal">
+          <span class="timeline__num">02</span>
+          <h3>Stone Selection</h3>
+          <p>Our gem experts pick each stone by hand for clarity, sparkle, and fair sourcing.</p>
+        </li>
+        <li class="timeline__step reveal">
+          <span class="timeline__num">03</span>
+          <h3>Handcrafting</h3>
+          <p>Our skilled jewelers shape the metal by hand over many hours.</p>
+        </li>
+        <li class="timeline__step reveal">
+          <span class="timeline__num">04</span>
+          <h3>Quality Inspection</h3>
+          <p>We check every piece closely to make sure it meets our high standards.</p>
+        </li>
+        <li class="timeline__step reveal">
+          <span class="timeline__num">05</span>
+          <h3>Final Masterpiece</h3>
+          <p>Signed, certified, and ready to be passed down in your family.</p>
+        </li>
+      </ol>
+    </section>
+    </div>
+
+    <!-- ===== Virtual Showcase ===== -->
+    <section class="section showcase" id="showcase">
+      <div class="section__head reveal">
+        <p class="eyebrow">03 — Our Showcase</p>
+        <h2 class="section__title">Jewelry That <em>Shines</em></h2>
+      </div>
+      <div class="showcase__grid">
+        <article class="glass-card reveal" data-tilt>
+          <div class="glass-card__shine"></div>
+          <img src="/images/masterpiece-1.jpg" alt="Cascading diamond necklace" />
+          <h3>Aurora Necklace</h3>
+          <p>Diamond necklace</p>
+        </article>
+        <article class="glass-card reveal" data-tilt>
+          <div class="glass-card__shine"></div>
+          <img src="/images/masterpiece-3.jpg" alt="Chandelier diamond earrings" />
+          <h3>Light Drops</h3>
+          <p>Diamond earrings</p>
+        </article>
+        <article class="glass-card reveal" data-tilt>
+          <div class="glass-card__shine"></div>
+          <img src="/images/masterpiece-5.jpg" alt="Sapphire pendant" />
+          <h3>Night Sapphire</h3>
+          <p>Sapphire pendant</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Legacy Wall ===== -->
+    <section class="section legacy" id="legacy">
+      <div class="legacy__bg" data-parallax="0.15"></div>
+      <div class="section__head reveal">
+        <p class="eyebrow">04 — Our History</p>
+        <h2 class="section__title">A Hundred Years of <em>Hard Work</em></h2>
+      </div>
+      <div class="legacy__timeline">
+        <div class="legacy__item reveal">
+          <span class="legacy__year">1924</span>
+          <div class="legacy__content">
+            <h3>Our First Workshop</h3>
+            <p>Aurelia Vance opens her first small workshop, promising to make jewelry that lasts a lifetime.</p>
+          </div>
+        </div>
+        <div class="legacy__item reveal">
+          <span class="legacy__year">1958</span>
+          <div class="legacy__content">
+            <h3>Our Master Jewelers</h3>
+            <p>Fourteen master jewelers join the team. Their methods are still used today.</p>
+          </div>
+        </div>
+        <div class="legacy__item reveal">
+          <span class="legacy__year">1989</span>
+          <div class="legacy__content">
+            <h3>Traditional Skills</h3>
+            <p>Aurelia starts using fairly sourced stones, long before others in the industry.</p>
+          </div>
+        </div>
+        <div class="legacy__item reveal">
+          <span class="legacy__year">Today</span>
+          <div class="legacy__content">
+            <h3>A Living Story</h3>
+            <p>Four generations later, every Aurelia piece is still finished by hand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Nature / Cozy Full-Page Video ===== -->
+    <div class="nature-video-section">
+      <video autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="/videos/nature-cozy.mp4" type="video/mp4" />
+      </video>
+      <div class="nature-video__overlay">
+        <div class="nature-video__caption reveal">
+          <p class="eyebrow">The Art of Slow Living</p>
+          <h2>Jewelry Born from<br /><em>Nature's Beauty</em></h2>
+          <p>Every Aurelia piece draws its inspiration from the quiet wonders of the natural world — the soft light of morning, the warmth of golden afternoons, and the timeless elegance of the earth's finest treasures.</p>
+          <a href="#collections" class="btn btn--ghost">Explore Collections</a>
+        </div>
+      </div>
+      <div class="nature-video__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </div>
+
+    <!-- ===== Jewelry Match Experience ===== -->
+    <div class="section-wrap section-wrap--champagne">
+    <section class="section match" id="match">
+      <div class="section__head reveal">
+        <p class="eyebrow">05 — Find Your Piece</p>
+        <h2 class="section__title">Find the Right Piece for <em>You</em></h2>
+      </div>
+      <div class="match__grid">
+        <a class="match-card reveal" href="/engagement-rings.html"><span class="match-card__icon">◈</span>
+          <h3>Engagement Rings</h3>
+          <p>Say yes with a beautiful ring.</p></a>
+        <a class="match-card reveal" href="/wedding-jewelry.html"><span class="match-card__icon">❋</span>
+          <h3>Wedding Jewelry</h3>
+          <p>Wedding rings that last forever.</p></a>
+        <a class="match-card reveal" href="/anniversary-gifts.html"><span class="match-card__icon">✦</span>
+          <h3>Anniversary Gifts</h3>
+          <p>Celebrate the years with a special gift.</p></a>
+        <a class="match-card reveal" href="/featured-collections.html"><span class="match-card__icon">♛</span>
+          <h3>Featured Collections</h3>
+          <p>Bold pieces that get noticed.</p></a>
+      </div>
+    </section>
+    </div>
+
+    <!-- ===== Customer Stories ===== -->
+    <div class="section-wrap section-wrap--champagne">
+    <section class="section stories" id="stories">
+      <div class="section__head reveal">
+        <p class="eyebrow">06 — What Our Customers Say</p>
+        <h2 class="section__title">Worn and <em>Loved</em></h2>
+      </div>
+      <div class="stories__grid">
+        <figure class="quote-card reveal">
+          <blockquote>"My grandmother's Aurelia ring became mine, and one day my daughter's. Nothing I own means more."</blockquote>
+          <figcaption>— Isabella R., Florence</figcaption>
+        </figure>
+        <figure class="quote-card reveal">
+          <blockquote>"The private meeting felt very special. They made exactly the piece I had pictured for years."</blockquote>
+          <figcaption>— Daniel M., New York</figcaption>
+        </figure>
+        <figure class="quote-card reveal">
+          <blockquote>"Every detail, even the box, is beautiful. Aurelia doesn't just sell jewelry — they make family treasures."</blockquote>
+          <figcaption>— Amara K., Dubai</figcaption>
+        </figure>
+      </div>
+    </section>
+    </div>
+
+    <!-- ===== Dual Video Panel ===== -->
+    <div class="dual-video-section" id="dualVideoSection">
+      <!-- Panel 1: nature-cozy teaser -->
+      <div class="dual-panel">
+        <video autoplay muted loop playsinline preload="auto" aria-hidden="true">
+          <source src="/videos/nature-cozy.mp4" type="video/mp4" />
+        </video>
+        <div class="dual-panel__veil"></div>
+        <span class="dual-panel__num" aria-hidden="true">01</span>
+        <div class="dual-panel__content">
+          <p class="eyebrow">Nature's Palette</p>
+          <h3>Inspired by the<br /><em>Natural World</em></h3>
+          <p>Earth's finest elements, transformed into jewelry that carries the quiet elegance of nature within every piece.</p>
+          <a href="/our-story.html" class="dual-panel__tag">Explore the Story</a>
+        </div>
+      </div>
+      <!-- Panel 2: lifestyle video -->
+      <div class="dual-panel">
+        <video autoplay muted loop playsinline preload="auto" aria-hidden="true">
+          <source src="/videos/lifestyle.mp4" type="video/mp4" />
+        </video>
+        <div class="dual-panel__veil"></div>
+        <span class="dual-panel__num" aria-hidden="true">02</span>
+        <div class="dual-panel__content">
+          <p class="eyebrow">The Aurelia Life</p>
+          <h3>Jewelry for Every<br /><em>Journey</em></h3>
+          <p>From morning routines to grand occasions, Aurelia pieces are made to be worn, loved, and carried with you everywhere.</p>
+          <a href="/custom-design.html" class="dual-panel__tag">Discover More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Featured Pieces ===== -->
+    <section class="section masterpieces" id="masterpieces">
+      <div class="section__head reveal">
+        <p class="eyebrow">07 — Featured Pieces</p>
+        <h2 class="section__title">Our Top <em>Picks</em></h2>
+      </div>
+      <div class="masonry">
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-2.jpg" alt="Solitaire engagement ring" /><figcaption>The Promise</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-3.jpg" alt="Chandelier earrings" /><figcaption>Light Drops</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-4.jpg" alt="Emerald bracelet" /><figcaption>Royal Vine</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-5.jpg" alt="Sapphire pendant" /><figcaption>Night Sapphire</figcaption></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-6.jpg" alt="Stacked gold rings" /><figcaption>Stacking Rings</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <div class="section-wrap section-wrap--light">
+    <section class="section about" id="about">
+      <div class="about__media reveal" data-tilt>
+        <img src="/images/about.jpg" alt="The Aurelia boutique interior" />
+      </div>
+      <div class="about__content reveal">
+        <p class="eyebrow">About Us</p>
+        <h2 class="section__title">Beautiful Jewelry, Built to <em>Last</em></h2>
+        <p class="about__lead">For a hundred years, we have believed jewelry should mean something — not just look nice.</p>
+        <div class="about__pillars">
+          <div><h4>How We Think</h4><p>We make jewelry to last, not to follow short trends.</p></div>
+          <div><h4>Traditional Skills</h4><p>Hand-finishing skills passed down through four generations.</p></div>
+          <div><h4>Fair Sourcing</h4><p>Every stone can be traced and is conflict-free.</p></div>
+          <div><h4>High Quality</h4><p>Every piece is certified and signed by the jeweler who made it.</p></div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section gallery" id="gallery">
+      <div class="section__head reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2 class="section__title">A <em>Gallery</em> of Light</h2>
+      </div>
+      <div class="masonry masonry--gallery">
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/celestial-diamonds.jpg" alt="Celestial diamonds" /></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/eternal-gold.jpg" alt="Eternal gold" /></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/artisan.jpg" alt="Artisan at work" /></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/royal-emeralds.jpg" alt="Royal emeralds" /></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/midnight-sapphire.jpg" alt="Midnight sapphire" /></figure>
+        <figure class="masonry__item reveal" data-lightbox><img src="/images/masterpiece-2.jpg" alt="Solitaire ring" /></figure>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <div class="section-wrap section-wrap--light">
+    <section class="section contact" id="contact">
+      <div class="contact__info reveal">
+        <p class="eyebrow">Book a Meeting</p>
+        <h2 class="section__title">Start Your <em>Custom</em> Order</h2>
+        <p class="contact__lead">Book a private meeting with our jewelers — in our shop or by video call.</p>
+        <ul class="contact__details">
+          <li><strong>Boutique</strong>18 Rue de la Lumière, Paris 1er, France</li>
+          <li><strong>Phone</strong><a href="tel:+33100000000">+33 1 00 00 00 00</a></li>
+          <li><strong>Email</strong><a href="mailto:atelier@aureliajewels.com">atelier@aureliajewels.com</a></li>
+          <li><strong>Hours</strong>Tue–Sat, 10:00 — 19:00 CET</li>
+        </ul>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="field field--name">
+          <input type="text" id="name" name="name" placeholder="Full Name" pattern="[A-Za-z\s]+" maxlength="60" required autocomplete="off" />
+          <label for="name">Full Name</label>
+        </div>
+        <div class="field field--email">
+          <input type="email" id="email" name="email" placeholder="Email Address" required />
+          <label for="email">Email Address</label>
+        </div>
+        <div class="field field--phone">
+          <label for="phone" class="field__static-label">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" inputmode="numeric" pattern="[0-9]+" maxlength="15" required autocomplete="off" />
+        </div>
+        <div class="field">
+          <select id="request" name="request" required>
+            <option value="" disabled selected hidden></option>
+            <option>Engagement Ring</option>
+            <option>Custom Order</option>
+            <option>See a Collection</option>
+            <option>Repair & Restore</option>
+          </select>
+          <label for="request">What you would like to talk about</label>
+        </div>
+        <div class="field">
+          <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn--gold btn--block" data-cursor="send">Book Meeting</button>
+        <p class="contact__success" id="formSuccess" hidden>Thank you — we will be in touch within one working day.</p>
+      </form>
+    </section>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="logo__mark">A</span>
+        <span class="logo__text">AURELIA<small>JEWELS</small></span>
+        <p>Handmade jewelry since 1924.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="/index.html#collections">Collections</a>
+        <a href="/our-story.html">Our Story</a>
+        <a href="/custom-design.html">Custom Design</a>
+        <a href="/materials.html">Materials</a>
+        <a href="/care-guide.html">Care Guide</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/testimonials.html">Testimonials</a>
+        <a href="/book-appointment.html">Book Appointment</a>
+      </nav>
+      <div class="footer__news">
+        <h4>Our Newsletter</h4>
+        <p>New pieces and private events, sent to your inbox.</p>
+        <form class="footer__news-form" id="newsForm">
+          <input type="email" placeholder="Your email" aria-label="Email for newsletter" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Aurelia Jewels. All rights reserved.</p>
+      <p>Made with care · Paris</p>
+    </div>
+  </footer>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
